@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Pribadi Rian Kurniawan - Web Developer, Network Architect, dan IoT Enthusiast.">
+    <title>Portofolio Pribadi | Rian Kurniawan</title>
+    <!-- Google Fonts Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Main Style CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="header" id="header">
+        <nav class="navbar container">
+            <a href="#home" class="nav-logo" id="nav-logo">Atha Wiguna</a>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link active" id="nav-link-home">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" id="nav-link-about">Tentang Ane</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#projects" class="nav-link" id="nav-link-projects">Proyek</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" id="nav-link-contact">Hubungi Ane</a>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="hero-container container">
+                <div class="hero-image-wrapper">
+                    <img src="assets/profile.jpg" alt="Foto Profil Rian Kurniawan" class="hero-profile-img" id="hero-profile-img">
+                </div>
+                <h1 class="hero-title" id="hero-title">Halo bre, gue Atha Wiguna</h1>
+                <p class="hero-description" id="hero-description">
+                    Hanya seseorang yang tersesat dalam ruang dan waktu, tidak mengerti apa itu coding namun cukup mengerti di dunia entertaiment.
+                </p>
+                <a href="#projects" class="btn btn-primary btn-hero-cta" id="btn-hero-cta">Liat Proyekku Bro</a>
+            </div>
+        </section>
+
+        <!-- Tentang Saya Section -->
+        <section class="about section" id="about">
+            <div class="container">
+                <h2 class="section-title" id="about-title">Tentang Ane</h2>
+                <div class="about-grid">
+                    <div class="about-info">
+                        <h3>Lau Sape Mpruy?</h3>
+                        <p class="about-text">
+                            Gw adalah mahasiswa Fakultas Pertanian di Jurusan Agroteknologi Universitas Lampung, yang saat ini lagi belajar berkembang kayak roti yang lagi dipanggang.
+                        </p>
+                        <p class="about-text">
+                            Gw percaya kalo coding ini cukup berguna di masa depan, karena itu gw mencoba masuk ke UKM Gradien karena di Program Studi gw juga ada codingnya nanti.
+                        </p>
+                        <div class="about-hobbies">
+                            <h3>Hobi & Minat</h3>
+                            <div class="hobbies-tags">
+                                <span class="hobby-tag">Makan</span>
+                                <span class="hobby-tag">Tidur</span>
+                                <span class="hobby-tag">Editing</span>
+                                <span class="hobby-tag">Gaming</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about-details">
+                        <div class="about-card education-card">
+                            <h3>Pendidikan</h3>
+                            <ul class="education-list">
+                                <li>
+                                    <span class="education-year">2025 - Sekarang</span>
+                                    <span class="education-major">S1 Agroteknologi</span>
+                                    <span class="education-school">Universitas Lampung</span>
+                                </li>
+                                <li>
+                                    <span class="education-year">2022 - 2025</span>
+                                    <span class="education-major">Jurusan IPA</span>
+                                    <span class="education-school">SMAIT Daarul 'Ilmi</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="about-card skills-card">
+                            <h3>Keahlian</h3>
+                            <div class="skills-container">
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>Editing (Photoshop dan Premiere Pro)</span>
+                                        <span>90%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-progress" style="width: 90%;"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>Hardware (Rakit PC)</span>
+                                        <span>82%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-progress" style="width: 82%;"></div></div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-info">
+                                        <span>IT Consultant</span>
+                                        <span>74%</span>
+                                    </div>
+                                    <div class="skill-bar"><div class="skill-progress" style="width: 74%;"></div></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Proyek Section -->
+        <section class="projects section" id="projects">
+            <div class="container">
+                <h2 class="section-title" id="projects-title">Proyek Ane</h2>
+                
+                <!-- Filter Buttons -->
+                <div class="filter-container" id="filter-container">
+                    <button class="filter-btn active" data-filter="all" id="filter-btn-all">Semua</button>
+                    <button class="filter-btn" data-filter="web" id="filter-btn-web">Editing</button>
+                    <button class="filter-btn" data-filter="net" id="filter-btn-net">Jasa Rakit PC</button>
+                    <button class="filter-btn" data-filter="iot" id="filter-btn-iot">IT Consultant</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid" id="projects-grid">
+                    <!-- Project 1: Editing -->
+                    <div class="project-card" data-category="web" id="project-card-1">
+                        <div class="project-img-wrapper">
+                            <img src="assets/soto.jpg" alt="Proyek 1" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-badge badge-web">Editing</span>
+                            <h3 class="project-title">Photoshop</h3>
+                            <p class="project-description">Aplikasi editing untuk desain, bisa gue ajarin kalo lagi free.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 2: Rakit PC -->
+                    <div class="project-card" data-category="net" id="project-card-2">
+                        <div class="project-img-wrapper">
+                            <img src="assets/pc.jpg" alt="Proyek 2" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-badge badge-net">Rakit PC</span>
+                            <h3 class="project-title">Jasa Rakit PC</h3>
+                            <p class="project-description">Baru beli PC tapi gabisa rakit? tenang ada gue!</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 3: IT Consultant -->
+                    <div class="project-card" data-category="iot" id="project-card-3">
+                        <div class="project-img-wrapper">
+                            <img src="assets/otw.jpg" alt="Proyek 3" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-badge badge-iot">IT Consultant</span>
+                            <h3 class="project-title">COMING SOON</h3>
+                            <p class="project-description">Ntar gue isi.</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 4: Editing -->
+                    <div class="project-card" data-category="web" id="project-card-4">
+                        <div class="project-img-wrapper">
+                            <img src="assets/ngedit.jpg" alt="Proyek 4" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-badge badge-web">Editing</span>
+                            <h3 class="project-title">Premiere Pro</h3>
+                            <p class="project-description">Premiere Pro, software editing anti-template bikin lo jadi jago!</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 5: Jasa Rakit PC -->
+                    <div class="project-card" data-category="net" id="project-card-5">
+                        <div class="project-img-wrapper">
+                            <img src="assets/repasta.jpg" alt="Proyek 5" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-badge badge-net">Repasta</span>
+                            <h3 class="project-title">Jasa Repasta Processor atau GPU</h3>
+                            <p class="project-description">Processor atau GPU lo panas? mau meledak? tenang gue repasta biar adem lagi yekan!</p>
+                        </div>
+                    </div>
+
+                    <!-- Project 6: IT Consultant -->
+                    <div class="project-card" data-category="iot" id="project-card-6">
+                        <div class="project-img-wrapper">
+                            <img src="assets/otw.jpg" alt="Proyek 6" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <span class="project-badge badge-iot">IT CONSULTANT</span>
+                            <h3 class="project-title">COMING SOON</h3>
+                            <p class="project-description">Ntar gue isi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Hubungi Saya Section -->
+        <section class="contact section" id="contact">
+            <div class="container">
+                <h2 class="section-title" id="contact-title">Hubungi Ane</h2>
+                <div class="contact-wrapper">
+                    <div class="contact-info-cards">
+                        <div class="contact-info-card">
+                            <div class="icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <p>athaw.hariwibowo@gmail.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-card">
+                            <div class="icon-wrapper">
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            </div>
+                            <div>
+                                <h4>Lokasi</h4>
+                                <p>Lampung, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-wrapper">
+                        <form id="contact-form" novalidate>
+                            <div class="form-group">
+                                <label for="name">Nama Lengkap</label>
+                                <input type="text" id="name" name="name" placeholder="Masukkin nama lo">
+                            </div>
+                            <div class="form-group">
+                                <label for="email">Alamat Email</label>
+                                <input type="email" id="email" name="email" placeholder="Masukkin email lo">
+                            </div>
+                            <div class="form-group">
+                                <label for="message">Isi Pesan</label>
+                                <textarea id="message" name="message" rows="5" placeholder="Isi pesan lo..."></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit" id="btn-submit">Kirim Pesan</button>
+                            <!-- Message Feedback Container -->
+                            <div class="form-message" id="form-message"></div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <p class="copyright">&copy; 2026 Rian Kurniawan. All Rights Reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub">GitHub</a>
+                <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                <a href="#" aria-label="Twitter">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Main JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
